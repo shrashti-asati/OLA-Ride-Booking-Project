@@ -38,7 +38,7 @@ OLA-Project/
 
 ## Author
 **Shrashti Asati**
-MBA - Business Analytics Domaingit 
+MBA - Business Analytics Domain 
 
 ### ScreenShorts:
 
@@ -63,4 +63,4 @@ MBA - Business Analytics Domaingit
 ![Ratings](https://github.com/shrashti-asati/OLA-Project/blob/main/Resources/Ratings%20Page.png)
 
 
-Make with ❤️ by Sumit Kushwaha
+## Made by Shrashti Asati - MBA 1st sem student!
