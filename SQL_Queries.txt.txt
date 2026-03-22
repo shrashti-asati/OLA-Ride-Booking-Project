@@ -1,0 +1,78 @@
+-- ============================================
+-- OLA Ride Booking Data Analysis
+-- Author: Shrashti Asati
+-- ============================================
+
+-- Create and Use Database
+CREATE DATABASE DA_Project;
+USE DA_Project;
+
+-- ============================================
+-- Q1. All Successful Bookings
+-- ============================================
+SELECT * FROM bookings
+WHERE Booking_Status = 'Success';
+
+-- ============================================
+-- Q2. Average Ride Distance by Vehicle Type
+-- ============================================
+SELECT AVG(Ride_distance) 
+FROM bookings
+GROUP BY Vehicle_Type;
+
+-- ============================================
+-- Q3. Total Cancelled Rides by Customer
+-- ============================================
+SELECT COUNT(*) FROM bookings
+WHERE Booking_Status = 'Canceled by Customer';
+
+-- ============================================
+-- Q4. Top 5 Customers by Total Rides
+-- ============================================
+SELECT Customer_ID, COUNT(Booking_ID) AS total_rides
+FROM bookings
+GROUP BY Customer_ID
+ORDER BY total_rides DESC 
+LIMIT 5;
+
+-- ============================================
+-- Q5. Rides Cancelled by Driver - Personal & Car Issue
+-- ============================================
+SELECT COUNT(*) AS Ride_Canceled 
+FROM bookings
+WHERE Canceled_Rides_by_Driver = 'Personal & Car related issue';
+
+-- ============================================
+-- Q6. Max and Min Driver Ratings for Prime Sedan
+-- ============================================
+SELECT MAX(Driver_Ratings), MIN(Driver_Ratings) 
+FROM bookings
+WHERE Vehicle_Type = 'Prime Sedan';
+
+-- ============================================
+-- Q7. Total Rides via UPI Payment
+-- ============================================
+SELECT COUNT(*) AS total_rides 
+FROM bookings
+WHERE Payment_Method = 'UPI';
+
+-- ============================================
+-- Q8. Average Customer Rating by Vehicle Type
+-- ============================================
+SELECT AVG(Customer_Rating) 
+FROM bookings
+GROUP BY Vehicle_Type;
+
+-- ============================================
+-- Q9. Total Revenue from Successful Rides
+-- ============================================
+SELECT SUM(Booking_Value) AS total_successful_ride_value 
+FROM bookings
+WHERE Booking_Status = 'Success';
+
+-- ============================================
+-- Q10. Incomplete Rides with Reason
+-- ============================================
+SELECT Booking_ID, Incomplete_Rides_Reason
+FROM bookings
+WHERE Incomplete_Rides = 'Yes';
