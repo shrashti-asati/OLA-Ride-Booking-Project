@@ -1,17 +1,17 @@
-# OLA Project # 🚗 OLA Ride Booking Data Analysis
+# OLA Project OLA Ride Booking Data Analysis
 
 
 
-## 📌 Project Overview
+## Project Overview
 This project analyzes OLA ride booking data to uncover trends in bookings, cancellations, revenue, and customer behavior. The analysis was performed using SQL for data querying, Excel for data cleaning, and Power BI for interactive dashboard creation.
 
-## 📂 Dataset
+## Dataset
 - **Source:** OLA Ride Booking Data
 - **Size:** 20,000+ rows
 - **Format:** CSV / Excel
 - **Key Columns:** Booking ID, Customer ID, Vehicle Type, Booking Status, Ride Distance, Payment Method, Revenue
 
-## 🛠️ Tools Used
+## Tools Used
 | Tool | Purpose |
 |------|---------|
 | MySQL Workbench | Data Analysis & Querying |
@@ -19,7 +19,7 @@ This project analyzes OLA ride booking data to uncover trends in bookings, cance
 | Power BI | Interactive Dashboard |
 | GitHub | Version Control |
 
-## 📊 Key Insights
+## Key Insights
 - Total Bookings: 20,407
 - Total Booking Value: 7M
 - 62% rides were successful
@@ -27,7 +27,7 @@ This project analyzes OLA ride booking data to uncover trends in bookings, cance
 - Revenue breakdown by payment method
 - Customer vs Driver ratings comparison
 
-## 📁 Project Structure
+## Project Structure
 OLA-Project/
 ├── SQL_Code/
 │   └── ola_queries.sql   
@@ -36,7 +36,7 @@ OLA-Project/
 ├── DA_Project.docx       
 └── README.md             
 
-## 🙋‍♀️ Author
+## Author
 **Shrashti Asati**
 MBA - Business Analytics
 
